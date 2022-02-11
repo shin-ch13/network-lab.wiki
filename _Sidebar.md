@@ -29,8 +29,7 @@
 * IS-IS
 * BGP
 * MPLS
-* Segment Routing <https://www.intellilink.co.jp/column/5g/2020/090700.aspx>
-* SRv6
+* [Segment Routing](https://github.com/shin-ch13/network-lab/wiki/Segment-Routing)
 * VRF
 * VRRP
 

@@ -4,7 +4,7 @@
 
 ### Linux Networking
 
-* ip
+* [ip](https://github.com/shin-ch13/network-lab/wiki/ip)
 * sysctl
 * iproute2
 

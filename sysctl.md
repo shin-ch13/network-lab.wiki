@@ -12,7 +12,7 @@
 * `/proc/sys/net/`直下はプロトコル等の大きな単位でディレクトリが切られている。
 
 ```
-% ls /proc/sys/net/
+$ ls /proc/sys/net/
 bridge/           core/             ipv4/             ipv6/             iw_cm/            netfilter/        nf_conntrack_max  unix/
 ```
 
@@ -23,7 +23,7 @@ bridge/           core/             ipv4/             ipv6/             iw_cm/  
   * デバイス(インターフェース)ごとのその他設定/ポリシー(`conf`ディレクトリ)
 * `route`ディレクトリ、`neigh`ディレクトリ、`conf`ディレクトリ配下はインターフェース名か、あるいは'all'または'default'のディレクトリで構成される
   * 'all'は現在存在する全てのインターフェースの設定に影響する。
-  *  'default'は、まだ作成されていないインターフェースの設定にも影響する。
+  * 'default'は、まだ作成されていないインターフェースの設定にも影響する。
 * 正直、ディレクトリの分割ポリシーがわからないのと、よく使うポリシーは`conf`ディレクトリにありそう
 
 ## command

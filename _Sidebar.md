@@ -5,7 +5,7 @@
 ### Linux Networking
 
 * [ip](https://github.com/shin-ch13/network-lab/wiki/ip)
-* sysctl
+* [sysctl](https://github.com/shin-ch13/network-lab/wiki/sysctl)
 * iproute2
 
 ### Test Infrastracture

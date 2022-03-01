@@ -32,8 +32,8 @@ bridge/           core/             ipv4/             ipv6/             iw_cm/  
 
 ```shell
 $ sysctl -a #利用できる全ての値を表示する。
-$ sysctl -a ${kernel_parameter} #パラメータの現在の設定を表示
-$ sysctl -a ${kernel_parameter}={0,1} #パラメータの設定を変更(一時的変更)
+$ sysctl -n ${kernel_parameter} #パラメータの現在の設定を表示
+$ sysctl -w ${kernel_parameter}={0,1} #パラメータの設定を変更(一時的変更)
 $ sysctl -p /etc/sysctl.conf #パラメータの設定を変更(永続的変更)
 ```
 

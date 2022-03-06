@@ -60,3 +60,9 @@
 * tcpdump
 * tshark
 * Wireshark
+
+### Python
+
+* [pyenv](https://github.com/shin-ch13/network-lab/wiki/pyenv)
+* [pipenv](https://github.com/shin-ch13/network-lab/wiki/pipenv)
+* [setuptools](https://github.com/shin-ch13/network-lab/wiki/setuptools)

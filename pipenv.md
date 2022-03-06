@@ -57,6 +57,6 @@ python_version = "3.6"
 
 ## Links
 
-<https://doku-pro.com/%E3%80%90python%E3%80%91%E4%BB%AE%E6%83%B3%E7%92%B0%E5%A2%83%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9%E3%80%90venv%E3%80%91%E3%80%90pipenv%E3%80%91/>
-<https://www.wakuwakubank.com/posts/255-python-pipenv-pyenv/>
-<https://www.m3tech.blog/entry/python-packaging#%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AB%E5%90%AB%E3%82%81%E3%82%8B%E3%81%B9%E3%81%8D%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB>
+* <https://doku-pro.com/%E3%80%90python%E3%80%91%E4%BB%AE%E6%83%B3%E7%92%B0%E5%A2%83%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9%E3%80%90venv%E3%80%91%E3%80%90pipenv%E3%80%91/>
+* <https://www.wakuwakubank.com/posts/255-python-pipenv-pyenv/>
+* <https://www.m3tech.blog/entry/python-packaging#%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AB%E5%90%AB%E3%82%81%E3%82%8B%E3%81%B9%E3%81%8D%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB>

@@ -42,9 +42,9 @@
 
 ## Links
 
-<https://www.mathpython.com/ja/ubuntu-python/>
-<https://github.com/pyenv/pyenv-installer>
-<https://laboradian.com/usage-of-pyenv/>
-<https://zenn.dev/neruo/articles/install-pyenv-on-ubuntu>
-<https://qiita.com/mogom625/items/b1b673f530a05ec6b423>
-<https://www.wakuwakubank.com/posts/255-python-pipenv-pyenv/>
+* <https://www.mathpython.com/ja/ubuntu-python/>
+* <https://github.com/pyenv/pyenv-installer>
+* <https://laboradian.com/usage-of-pyenv/>
+* <https://zenn.dev/neruo/articles/install-pyenv-on-ubuntu>
+* <https://qiita.com/mogom625/items/b1b673f530a05ec6b423>
+* <https://www.wakuwakubank.com/posts/255-python-pipenv-pyenv/>

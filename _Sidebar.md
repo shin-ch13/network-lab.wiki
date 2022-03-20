@@ -28,7 +28,7 @@
 * OSPF
 * IS-IS
 * BGP
-* MPLS
+* [MPLS](https://github.com/shin-ch13/network-lab/wiki/mpls)
 * [Segment Routing](https://github.com/shin-ch13/network-lab/wiki/Segment-Routing)
 * VRF
 * VRRP

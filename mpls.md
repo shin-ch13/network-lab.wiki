@@ -33,7 +33,7 @@
 
 * `Egress LER`は厳密に言うとMPLSヘッダの取り外しとCEへのルーティングを行うため  
   `LFIB`と`FIB`の双方を参照する。これを避けるため`Egress LER`手前の`LSR`でMPLSヘッダを取り除くケースが多い
-  * これを`PHP(Penultimate Hop Popping)`といい、`Implicit Null (ラベル:3)`をラベル付加している
+  * これを`PHP(Penultimate Hop Popping)`といい、`Implicit Null (ラベル:3)`へラベルスイッチングをしている
 
 ## LDP Knowledge
 
